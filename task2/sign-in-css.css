@@ -1,0 +1,85 @@
+body{
+    background-image: url(back.avif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    color: black;
+    font-family: Arial, sans-serif;
+    margin: 0;
+
+}
+#box{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    background-color: white;
+    border-radius: 24px;
+    border: 0px solid white;
+    height: auto;
+    width: 300px;
+    gap: 10px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+}
+#mail{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding-left: 10px; 
+    padding-bottom: 10px;
+}
+#mail-icon{
+    height: 30px;
+    width: 30px;
+}
+#email{
+    width: 250px;
+    border-radius: 150px;
+    border: 1px solid gray; 
+}
+#pass{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px; 
+}
+#password-icon{
+    height: 30px;
+    width: 30px;
+}
+#password{
+    width: 250px;
+    border-radius: 150px;
+    border: 1px solid gray; 
+}
+#Sign{
+    background-color: #43e97b;;
+    width: 100px;
+    border: 1px solid 43e97b;
+    border-radius: 100px;
+    left: 50%;
+    font-size: 20px;
+    margin: 20px auto 0  auto;
+}
+#sign-in{
+    text-align: center;
+    color: blue;
+    padding-bottom: 10px;
+
+}
+#button{
+    justify-content: space-between;
+    }
+#Signin{
+    background-color: #4facfe	;;
+    width: 100px;
+    border: 1px solid #4facfe	;
+    border-radius: 100px;
+    left: 50%;
+    font-size: 20px;
+    margin: 20px auto 0  70px;
+}    
